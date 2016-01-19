@@ -34,9 +34,9 @@ Zapytania obsługiwane przez radiowęzeł:
         - "id" - obowiązkowe - jednoznaczny identyfikator radiowęzła, brak spacji, lowercase, znaki alfanumeryczne + '_' + '-'
     - brak możliwych błędów 
     - przykład:
-    ```
+    ```python
     {"request":"ping"}
-    {"request":"ok",version:1,name:"Staszic Music",id="staszic_music"}
+    {"request":"ok",version:1,name:"Staszic Music",id:"staszic_music"}
     ```
 - "play"
     - info: zapytanie o odtworzenie podanego utworu
@@ -48,7 +48,7 @@ Zapytania obsługiwane przez radiowęzeł:
         - "notFound" - nie znaleziono danych pod uri
         - "formatNotRecognised" - nie obsługiwany formatNotRecognised
     - przykłady:
-    ```
+    ```python
     {"request":"play","uri":"/music/The\ Doors/Box\ Set/01\ Five\ To\ One.mp3"}
     {"request":"ok"}
     {"request":"play","uri":"/music/The\ Doors/1969\ -\ More/01\ -\ Cirrus\ Minor.mp3"}
@@ -61,7 +61,7 @@ Zapytania obsługiwane przez radiowęzeł:
     - odpowiedź nie zawiera dodatkowych parametrów
     - brak możliwych błędów
     - przykłady:
-    ```
+    ```python
     {"request":"vol","vol":30}
     {"request":"ok"}
     {"request":"vol","vol":120}
@@ -73,7 +73,7 @@ Zapytania obsługiwane przez radiowęzeł:
         - odpowiedź nie zawiera dodatkowych parametrów
         - brak możliwych błędów
         - przykłady:
-        ```
+        ```python
         {"request":"stop"}
         {"request":"ok"}
         ```
