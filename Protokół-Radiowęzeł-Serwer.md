@@ -13,7 +13,7 @@ Zapytania specjalne, na które nie odpowiada się:
 - "error" - próba zastosowania się do poprzedniego zapytania zakończyła się błędem, gotowość na nowe zapytanie
     - "type" - pole obowiązkowe - określa rodzaj błędu (klucz błędu zrozumiały dla drugiej strony)x
     - "comment" - pole opcjonalne - zawiera czytelny dla człowieka opis błędu
-    - "cat" - POLE OBOWIĄŻKOWE!!!111!!1asdakad - musi zawierać dokładnie "=^..^=". Inna treść jest niedopuszczalna! Jego istnienie jest niezbędne dla zdrowia psuchicznego programisty czytającego logi!!!!
+    - "cat" - POLE OBOWIĄŻKOWE!!!111!!1asdakad - musi zawierać dokładnie "=^..^=". Inna treść jest niedopuszczalna! Jego istnienie jest niezbędne dla zdrowia psychicznego programisty czytającego logi!!!!
     - opcjonalnie może zawierać inne parametry stosowanie do typu błędu
     - szczególne typy błędów (mogą wystąpić dla każdego zapytania):
         - "missingParameter" - brakuje obowiązkowego parametru
