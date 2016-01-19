@@ -49,9 +49,9 @@ Zapytania obsługiwane przez radiowęzeł:
         - "formatNotRecognised" - nie obsługiwany formatNotRecognised
     - przykłady:
     ```python
-    {"request":"play","uri":"/music/The\ Doors/Box\ Set/01\ Five\ To\ One.mp3"}
+    {"request":"play","uri":"/music/The Doors/Box Set/01 Five To One.mp3"}
     {"request":"ok"}
-    {"request":"play","uri":"/music/The\ Doors/1969\ -\ More/01\ -\ Cirrus\ Minor.mp3"}
+    {"request":"play","uri":"/music/The Doors/1969 - More/01 - Cirrus Minor.mp3"}
     {"request":"error", "type":"notFound", "cat":"=^..^="}
     ```
 - "vol"
