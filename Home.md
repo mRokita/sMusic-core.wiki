@@ -31,7 +31,14 @@ Opis idei połączeń:
 
 Opisy połączeń
 
-1. Połączenie nawiązywane przez RADIO uruchomione przez cały czas, od uruchomienia systemu.
+1. Połączenie nawiązywane przez _RADIO_ uruchomione przez cały czas, od uruchomienia systemu
+   
    Przesyłane dane:
    * Handshake uwierzytelniający klienta jako RADIO lub WWW
-   * Zapytania wysyłane od RADIO do usługi TCP serwera
+   * Zapytania wysyłane od _RADIO_ do usługi TCP serwera
+2. Połączenie nawiązywane przez instancję serwisu WWW z serwisem TCP na _SERWER_ na czas działania instancji WWW (czyli do załadowania strony)
+
+   Przesyłane dane:
+   * Zapytania od serwisu WWW do _RADIO_ są przesyłane do usługi TCP na _SERWER i  przesłane dalej do _RADIO_
+   * Odpowiedzi od _RADIO_ są przesyłane do odpowiedniej instancji WWW (w oparciu o klucz "msgid", czytaj Protokół Radiowęzeł-Serwer)
+ 
