@@ -5,6 +5,10 @@ _sMusic_ jest systemem udostępnionym na licencji [ruchu wolnego oprogramowania]
 ### Cel projektu
 _sMusic_ ma przede wszystkim służyć polskim szkołom dając możliwość zdalnej kontroli nad muzyką odtwarzaną w szkolnych _radiowęzłach_
 
+Będzie udostępniał intuicyjną, responsywną aplikację WWW zapewniającą kontrolę nad odtwarzaniem muzyki (głośność, przełączenie na ręczną kontrolę pozwalającą na bezpośrednią kontrolę nad odtwarzaczem).
+Automatyczna kontrola będzie polegała na ładowaniu kolejki odtwarzania na przerwie z kalendarza playlist tworzonego za pomocą tej aplikacji.
+Kalendarz będzie miał możliwość ustawienia uprawnień dla każdego użytkownika systemu, tak, aby dana osoba mogła stworzyć własną playlistę na wybraną przerwę.
+Konta w serwisie będą synchronizowane z szkolnym serwerem LDAP, więc nie będzie potrzeby zakładania dodatkowego konta.W dalszym stadium projektu  
 ### Maszyny, na których będzie oparty system
 _SERWER_ - komputer hostujący usługi TCP i HTTP, najlepiej, jeśli posiada publiczne IP.
 
