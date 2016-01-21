@@ -1,1 +1,8 @@
-Welcome to the sMusic-core wiki!
+# sMusic
+### Idea projektu
+_sMusic_ jest systemem udostępnionym na licencji [ruchu wolnego oprogramowania](http://www.gnu.org/philosophy/free-software-intro.pl.html) służącym do zdalnej kontroli nad odtwarzaniem muzyki przez aplikację webową. Projekt jest aktualnie w wczesnej fazie beta.
+### Cel projektu
+_sMusic_ ma przede wszystkim służyć Polskim szkołom dająć możliwość zdalnej kontroli nad muzyką odtwarzaną w szkolnych _radiowęzłach_
+
+### Działanie połączenia
+![](http://cw.besaba.com/upload/773894opispołączenia.png)
