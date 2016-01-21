@@ -40,5 +40,5 @@ Opisy połączeń
 
    Przesyłane dane:
    * Zapytania od serwisu WWW do _RADIO_ są przesyłane do usługi TCP na _SERWER i  przesłane dalej do _RADIO_
-   * Odpowiedzi od _RADIO_ są przesyłane do odpowiedniej instancji WWW (w oparciu o klucz "msgid", czytaj Protokół Radiowęzeł-Serwer)
+   * Odpowiedzi od _RADIO_ są przesyłane do odpowiedniej instancji WWW (w oparciu o klucz [msgid](https://github.com/StaszicCode/sMusic-core/wiki/Protok%C3%B3%C5%82-Radiow%C4%99ze%C5%82-Serwer---wersja-0.2))
  
