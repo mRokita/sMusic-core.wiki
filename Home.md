@@ -13,7 +13,7 @@ Konta w serwisie będą synchronizowane z szkolnym serwerem LDAP, więc nie bę
 
 W dalszym stadium projektu dodamy także możliwość rejestracji za pomocą adresu email, aby umożliwić korzystanie z systemu także szkołom, które nie posiadają usługi katalogowej.  
 ### Maszyny, na których będzie oparty system
-_SERWER_ - komputer hostujący usługi TCP i HTTP, najlepiej, jeśli posiada publiczne IP.
+_SERWER_ - komputer hostujący usługi TCP i HTTP, najlepiej, jeśli posiada publiczne IP
 
 _RADIO_ - komputer podłączony do głośników, musi osiągać w sieci _SERWER_
 ### Komponenty systemu
