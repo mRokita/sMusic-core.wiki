@@ -5,6 +5,6 @@ _sMusic_ jest systemem udostępnionym na licencji [ruchu wolnego oprogramowania]
 _sMusic_ ma przede wszystkim służyć polskim szkołom dając możliwość zdalnej kontroli nad muzyką odtwarzaną w szkolnych _radiowęzłach_
 
 ### Działanie połączenia
-Opis protokołu: [Radiowęzeł-Serwer 0.2]https://github.com/StaszicCode/sMusic-core/wiki/Protok%C3%B3%C5%82-Radiow%C4%99ze%C5%82-Serwer---wersja-0.2
+Opis protokołu: [Radiowęzeł-Serwer 0.2](https://github.com/StaszicCode/sMusic-core/wiki/Protok%C3%B3%C5%82-Radiow%C4%99ze%C5%82-Serwer---wersja-0.2)
 Opis idei połączeń:
 ![](http://cw.besaba.com/upload/773894opispołączenia.png)
