@@ -26,6 +26,7 @@ _RADIO_ - komputer podłączony do głośników, musi osiągać w sieci _SERWER
  
 ### Działanie połączenia
 Opis protokołu: [Radiowęzeł-Serwer 0.2](https://github.com/StaszicCode/sMusic-core/wiki/Protok%C3%B3%C5%82-Radiow%C4%99ze%C5%82-Serwer---wersja-0.2)
+
 Opis idei połączeń:
 [![](http://cw.besaba.com/upload/734119opispołączenia_2.png)](http://cw.besaba.com/upload/734119opispołączenia_2.png)
 
