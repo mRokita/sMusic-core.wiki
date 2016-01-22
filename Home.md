@@ -43,11 +43,11 @@ Opisy połączeń
        * Odpowiedzi od _RADIO_ są przesyłane do odpowiedniej instancji _WWW_ (w oparciu o klucz [msgid](https://github.com/StaszicCode/sMusic-core/wiki/Protok%C3%B3%C5%82-Radiow%C4%99ze%C5%82-Serwer---wersja-0.2))
  
 3. _Połączenie_ przez powłokę systemową serwisu TCP na _RADIO_ z odtwarzaczem [CMUS](https://github.com/cmus/cmus)
-    * Przesyłane dane:
+   * Przesyłane dane:
        * Zapytania wysyłane od klienta TCP _RADIO_ do odtwarzacza [CMUS](https://github.com/cmus/cmus) za pomocą cmus-remote.
        * Odpowiedzi są odbierane z STDOUT(np. cmus-remote -Q) lub z plików tekstowych (np. aktualna playlista)
 4. Jedyne połączenie TCP przez które _RADIO_ bezpośrednio wysyła zapytania do _SERWER_
-    * Przesyłane dane:
+   * Przesyłane dane:
         * Zapytania wysyłane od _RADIO_ do _SERWER_ - zapytania o playlistę na daną przerwę, o zawartość bazy danych itd.
         * Odpowiedzi na zapytania _RADIO_
 5. Połączenie nawiązywane przez _WWW_ z _RADIO_ na czas ładowania strony
