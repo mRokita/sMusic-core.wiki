@@ -36,9 +36,22 @@ Opisy połączeń
 1. Połączenie nawiązywane przez _RADIO_ uruchomione przez cały czas, od uruchomienia systemu
    * Przesyłane dane:
        * Handshake uwierzytelniający klienta jako _RADIO_ lub _WWW_
-       * Asynchroniczne zapytania od _RADIA_ do serwera i przekazywane przez serwer of _WWW_ zapytania do _RADIA_
+       * Asynchroniczne zapytania od _RADIA_ do serwera i przekazywane przez serwer od _WWW_ zapytania do _RADIA_
 2. Połączenie nawiązywane przez instancję serwisu WWW z serwisem TCP na _SERWER_ na czas działania instancji _WWW_ (czyli do załadowania strony)
    * Przesyłane dane:
        * Zapytania od serwisu _WWW_ do _RADIO_ są przesyłane do usługi TCP na _SERWER_ i  przesłane dalej do _RADIO_
        * Odpowiedzi od _RADIO_ są przesyłane do odpowiedniej instancji _WWW_ (w oparciu o klucz [msgid](https://github.com/StaszicCode/sMusic-core/wiki/Protok%C3%B3%C5%82-Radiow%C4%99ze%C5%82-Serwer---wersja-0.2))
  
+3. _Połączenie_ przez powłokę systemową serwisu TCP na _RADIO_ z odtwarzaczem [CMUS](https://github.com/cmus/cmus)
+    * Przesyłane dane:
+       * Zapytania wysyłane od klienta TCP _RADIO_ do odtwarzacza [CMUS](https://github.com/cmus/cmus) za pomocą cmus-remote.
+       * Odpowiedzi są odbierane z STDOUT(np. cmus-remote -Q) lub z plików tekstowych (np. aktualna playlista)
+4. Jedyne połączenie TCP przez które _RADIO_ bezpośrednio wysyła zapytania do _SERWER_
+    * Przesyłane dane:
+        * Zapytania wysyłane od _RADIO_ do _SERWER_ - zapytania o playlistę na daną przerwę, o zawartość bazy danych itd.
+        * Odpowiedzi na zapytania _RADIO_
+5. Połączenie nawiązywane przez _WWW_ z _RADIO_ na czas ładowania strony
+   * Przesyłane dane:
+        * Zapytania o kolejkę, odtwarzany utwór, status odtwarzacza
+        * Polecenia zmiany głośności, kolejki, pauzowanie odtwarzania na żądanie użytkownika serwisu _WWW_
+        * Odpowiedzi od _RADIO_ wysyłane do _WWW_
