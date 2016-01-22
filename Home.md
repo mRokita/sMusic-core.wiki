@@ -9,9 +9,13 @@ Udostępniał będzie intuicyjną, responsywną aplikację WWW zapewniającą
 Automatyczna kontrola będzie polegała na ładowaniu kolejki odtwarzania na przerwie z kalendarza playlist tworzonego za pomocą tej aplikacji.
 
 Kalendarz będzie miał możliwość ustawienia uprawnień dla każdego użytkownika systemu, tak, aby dana osoba mogła stworzyć własną playlistę na wybraną przerwę.
-Konta w serwisie będą synchronizowane z szkolnym serwerem LDAP, więc nie będzie potrzeby zakładania dodatkowego konta.'
+Konta w serwisie będą synchronizowane z szkolnym serwerem LDAP, więc nie będzie potrzeby zakładania dodatkowego konta.
 
 W dalszym stadium projektu dodamy także możliwość rejestracji za pomocą adresu email, aby umożliwić korzystanie z systemu także szkołom, które nie posiadają usługi katalogowej.  
+
+Projekt został stworzony z myślą o unowocześnieniu działania szkolnych radiowęzłów poprzez możliwość uruchamiania już wcześniej przygotowanych playlist (mogą one być także moderowane przez odpowiednie osoby) oraz możliwość zdalnej kontroli nad odtwarzaniem.
+To rozwiązanie umożliwia uczniom także swego rodzaju demokrację w wybieraniu utworów.
+ 
 ### Maszyny, na których będzie oparty system
 _SERWER_ - komputer hostujący usługi TCP i HTTP, najlepiej, jeśli posiada publiczne IP
 
